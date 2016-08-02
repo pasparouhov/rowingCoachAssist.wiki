@@ -9,12 +9,11 @@ Welcome to the rowingCoachAssist wiki!
     * [External services](#external-services)
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
-    * [Week 2](#week-2)
-    * [Week 3](#week-3)
-    * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
+    * [Day 2](#day-2)
+    * [Day 4](#day-4)
+    * [Day 6](#day-6)
+    * [Day 8](#day-8)
+    * [Day 10](#day-10)
 
 ---
 
@@ -44,16 +43,14 @@ After a coach can record times and performances of individual rowers.
 #### Views, View Controllers, and other Classes
 * Views
   * 4 views
-    * testorino
-    * testorino
-    * 
+    * Weather view
+    * Team manager view
+    * Stroke rate and speed view
+    * Workout ideas
 * View Controllers
-  * [list all view controllers you will need]
+  * Need view controllers for all 4 views
 * Other Classes
-  * [list any other classes you will need]
-
-#### Data models
-* [list all Parse data models your app will need]
+  * Rower class for team manager
 
 [Back to top ^](#)
 
@@ -62,26 +59,22 @@ After a coach can record times and performances of individual rowers.
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
+#### Day 2
 _planing your app_
-* [goals for the week]
+* Finish UI for half of the views.
 
-#### Week 2
+#### Day 4
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Finish all UI begin on logic
 
-#### Week 3
-* [goals for the week]
+#### Day 6
+* Work on finishing logic
 
-#### Week 4
-* [goals for the week, should be finishing all core features]
+#### Day 8
+* Finish logic begin polishing
 
-#### Week 5
+#### Day 10
 _starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Have completed app
 
 [Back to top ^](#)
