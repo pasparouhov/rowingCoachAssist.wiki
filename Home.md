@@ -37,7 +37,7 @@ After a coach can record times and performances of individual rowers.
 ### Technical
 
 #### External services
-* Need a weather API.
+* Need a weather API
 * Need access to speed
 
 #### Views, View Controllers, and other Classes
@@ -57,14 +57,11 @@ After a coach can record times and performances of individual rowers.
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Day 2
-_planing your app_
 * Finish UI for half of the views.
 
 #### Day 4
-_finishing a usable build_
 * Finish all UI begin on logic
 
 #### Day 6
@@ -74,7 +71,6 @@ _finishing a usable build_
 * Finish logic begin polishing
 
 #### Day 10
-_starting the polish_
 * Have completed app
 
 [Back to top ^](#)
