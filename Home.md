@@ -46,7 +46,7 @@ After a coach can record times and performances of individual rowers.
   * 4 views
     * testorino
     * testorino
-    * testorino
+    * 
 * View Controllers
   * [list all view controllers you will need]
 * Other Classes
