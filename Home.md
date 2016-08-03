@@ -38,7 +38,7 @@ After a coach can record times and performances of individual rowers.
 
 #### External services
 * Need a weather API
-* Need access to speed
+* Need access to speed of iphone
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -59,18 +59,23 @@ After a coach can record times and performances of individual rowers.
 ### MVP Milestones
 
 #### Day 2
+8-3-16
 * Finish UI for half of the views.
 
 #### Day 4
+8-5-16
 * Finish all UI begin on logic
 
 #### Day 6
+8-9-16
 * Work on finishing logic
 
 #### Day 8
+8-11-16
 * Finish logic begin polishing
 
 #### Day 10
+8-13-16
 * Have completed app
 
 [Back to top ^](#)
